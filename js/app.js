@@ -6,18 +6,16 @@ fetch('products.json')
     renderProducts(data.printsh1t, "print-grid");
     renderProducts(data.divers, "divers-grid");
 
-    // 👉 centrage après rendu
+    // centrage après rendu
     updateCarouselCentering("splash-grid");
     updateCarouselCentering("print-grid");
     updateCarouselCentering("divers-grid");
 });
 
-function renderProducts(products, containerId){
-
+function renderProducts(products, containerId) {
     const container = document.getElementById(containerId);
 
     products.forEach(product => {
-
         const isVideo = /\.(mp4|webm|ogg)$/i.test(product.image);
 
         const media = isVideo
@@ -30,10 +28,35 @@ function renderProducts(products, containerId){
                 <img src="${product.image}" alt="${product.title}">
               `;
 
-        if (product.zoom === true) {
+        const cardClass = `card ${product.loupe ? "loupe" : ""}`;
 
+        
+        if (product.zoom === true) {
             container.innerHTML += `
-                <div class="card zoomable" data-img="${product.image}">
+                <div class="${cardClass} zoomable" data-img="${product.image}">
+                    <div class="thumb">
+                        ${media}
+                    </div>
+                    <p>${product.title}</p>
+                </div>
+            `;
+        } else if (product.url) {
+            
+            container.innerHTML += `
+                <a class="${cardClass}"
+                   href="${product.url}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <div class="thumb">
+                        ${media}
+                    </div>
+                    <p>${product.title}</p>
+                </a>
+            `;
+        } else {
+            
+            container.innerHTML += `
+                <div class="${cardClass}">
                     <div class="thumb">
                         ${media}
                     </div>
@@ -41,23 +64,9 @@ function renderProducts(products, containerId){
                 </div>
             `;
         }
-        else {
-
-            container.innerHTML += `
-                <a class="card ${product.loupe ? 'loupe' : ''}"
-                   href="${product.url}"
-                   target="_blank">
-
-                    <div class="thumb">
-                        ${media}
-                    </div>
-
-                    <p>${product.title}</p>
-                </a>
-            `;
-        }
     });
 }
+
 
 function scrollCarousel(id, direction){
 
@@ -110,7 +119,7 @@ function updateCarouselCentering(id) {
 
     carousel.classList.remove("centered");
 
-    // estimation largeur d'une card (stable avec ton design)
+    // estimation largeur d'une card
     const cardWidth = 260;
 
     const totalWidth = items * cardWidth;
