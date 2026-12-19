@@ -39,47 +39,43 @@
       "url": "doc_parts.html"
     },
     {
-      "title": "SH1TN4DE Preview Body2",
+      "title": "SH1TN4DE PAGE",
       "image": "printshit-img/flash.jpg",
-      "url": "404.html"
+      "url": "printshit.html"
     },
 	    {
       "title": "AmmoBox 7.62x51 25u",
       "image": "printshit-img/762-25.jpg",
-      "url": "404.html",
+      "url": "https://cults3d.com/fr/mod%C3%A8le-3d/divers/7-62-x-51-boite-de-munition-camo-25-cartouches-pr1ntsh1t",
 	  "loupe": true
     },
 	    {
       "title": "AmmoBox 9mm 50u",
       "image": "printshit-img/9mm.jpg",
-      "url": "404.html",
+      "url": "https://cults3d.com/fr/mod%C3%A8le-3d/divers/9mm-boite-de-transport-50-cartouches-boite-a-glissiere-ergonomique-design",
 	  "loupe": true
     },
 		    {
       "title": "SH1TN4DE Preview Body4",
-      "image": "printshit-img/poigne.jpg",
-      "url": "404.html"
+      "image": "printshit-img/poigne.jpg"
     },
 	    {
       "title": "SH1TN4DE Preview Body3",
-      "image": "printshit-img/rond-rainure.jpg",
-      "url": "404.html"
+      "image": "printshit-img/rond-rainure.jpg"
     },
 		{
       "title": "SH1TN4DE ViewCut v0.4",
       "image": "printshit-img/cut.jpg",
-      "url": "404.html",
 	  "loupe": true
     },
 		{
       "title": "SH1TN4DE v0.1-v0.2",
-      "image": "printshit-img/v0.1v0.2.jpg",
-      "url": "404.html"
+      "image": "printshit-img/v0.1v0.2.jpg"
     },
 	    {
       "title": "SH1TN4DE Preview Body3",
-      "image": "printshit-img/rond-rainure.jpg",
-      "url": "404.html"
+      "image": "printshit-img/rond-rainure.jpg"
+  
     },
 	    {
       "title": "SH1TN4DE Body1 skin",
@@ -91,7 +87,7 @@
 
   "divers": [
     {
-      "title": "Test",
+      "title": "404",
       "image": "splash-img/test.jpg",
       "url": "404.html"
     }

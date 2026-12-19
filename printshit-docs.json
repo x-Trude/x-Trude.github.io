@@ -1,117 +1,360 @@
 {
   "products": [
-  
     {
       "id": "Assemblage",
-
-      "title": "Documentation d'assemblage",
-
-      "thumbnail": "printshit-img/assemblage.jpg",
-
+      "category": "body",
+      "title": "BODY1 - SIMPLE",
+      "thumbnail": "printshit-img/body1_simple.jpg",
       "content": [
-        {
-          "type": "title",
-          "text": "Présentation"
-        },
-        {
-          "type": "paragraph",
-          "text": "Ce système permet de bloquer les T-Nuts dans les rails de foil..."
-        },
-        {
-          "type": "image",
-          "src": "printshit-img/sprus.jpg"
-        },
-        {
-          "type": "title",
-          "text": "Utilisation"
-        },
-        {
-          "type": "paragraph",
-          "text": "Compatible M6 et M8, installation simple sans outil spécifique."
-        },
-        {
-          "type": "gallery",
-          "images": [
-            "printshit-img/sprus.jpg",
-            "printshit-img/detail1.jpg"
-          ]
-        },
-        {
-          "type": "link",
-          "text": "Voir sur Cults3D",
-          "url": "https://cults3d.com/fr/..."
-        }
+        {"type":"title","text":"Body1 - Simple"},
+        {"type":"paragraph","text":"Le body de base compris dans le kit d'origine"},
+        {"type":"gallery","images":["printshit-img/body1_simple.jpg","printshit-img/body1_simple2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Conception hexagonale ergonomique assurant une bonne prise en main, même avec des gants d'airsoft.<br>Parois fines permettant une impression 3D rapide et économique en filament tout en gardant une résistance aux impacts.<br> 6 larges ouvertures sur chaque face pour évacuer le son directement et éviter une acoustique."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur le kit de base Cults3D","url":"404.html"}
       ]
     },
-
     {
-      "id": "gopro-mount",
-
-      "title": "Wing Camera Support",
-
-      "thumbnail": "printshit-img/gpmount.jpg",
-
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY1 - TOILE",
+      "thumbnail": "printshit-img/body1_toile.jpg",
       "content": [
-        {
-          "type": "title",
-          "text": "Présentation"
-        },
-        {
-          "type": "paragraph",
-          "text": "Support caméra pour wingfoil compatible GoPro, DJI et 360."
-        },
-        {
-          "type": "video",
-          "src": "videos/demo.mp4"
-        }
+        {"type":"title","text":"Body1 - Toile"},
+        {"type":"paragraph","text":"Le body TOILE"},
+        {"type":"gallery","images":["printshit-img/body1_toile.jpg","printshit-img/body1_toile2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Reprend la forme hexagonale de base avec un motif toile d'araignée pour un style personnalisé et un grip nettement amélioré entre les mains."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
       ]
     },
-
     {
-      "id": "gopro-mount",
-
-      "title": "Wing Camera Support",
-
-      "thumbnail": "printshit-img/gpmount.jpg",
-
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY1 - FUZZYLINE",
+      "thumbnail": "printshit-img/fuzzyline.jpg",
       "content": [
-        {
-          "type": "title",
-          "text": "Présentation"
-        },
-        {
-          "type": "paragraph",
-          "text": "Support caméra pour wingfoil compatible GoPro, DJI et 360."
-        },
-        {
-          "type": "video",
-          "src": "videos/demo.mp4"
-        }
+        {"type":"title","text":"Body1 - Fuzzyline"},
+        {"type":"paragraph","text":"Le body de base avec motif fuzzyline"},
+        {"type":"gallery","images":["printshit-img/fuzzyline.jpg","printshit-img/fuzzyline2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Reprend la forme hexagonale de base avec ajout d'un motif type fuzzy en motif veine de bois pour un style personnalisé et un grip nettement amélioré entre les mains."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
       ]
     },
-
     {
-      "id": "gopro-mount",
-
-      "title": "Wing Camera Support",
-
-      "thumbnail": "printshit-img/gpmount.jpg",
-
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY1 - MINIVORO",
+      "thumbnail": "printshit-img/minivoro.jpg",
       "content": [
-        {
-          "type": "title",
-          "text": "Présentation"
-        },
-        {
-          "type": "paragraph",
-          "text": "Support caméra pour wingfoil compatible GoPro, DJI et 360."
-        },
-        {
-          "type": "video",
-          "src": "videos/demo.mp4"
-        }
+        {"type":"title","text":"Body1 - MiniVoro"},
+        {"type":"paragraph","text":"Le body de base avec motif Minivoro"},
+        {"type":"gallery","images":["printshit-img/minivoro.jpg","printshit-img/minivoro2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Reprend la forme hexagonale de base avec ajout d'un motif Voronoi pour un style personnalisé et un grip nettement amélioré entre les mains."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
       ]
-    }	
-	
+    },
+    {
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY1 - WOOD",
+      "thumbnail": "printshit-img/body1_wood.jpg",
+      "content": [
+        {"type":"title","text":"Body1 - Wood"},
+        {"type":"paragraph","text":"Le body de base avec motif WOOD"},
+        {"type":"gallery","images":["printshit-img/body1_wood.jpg","printshit-img/body1_wood2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Reprend la forme hexagonale de base avec ajout d'un motif type bois pour un style personnalisé et un grip nettement amélioré entre les mains.<br>Les rayures s'imprime très bien avec un effet surprenant a la lumière."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY2 - SIMPLE",
+      "thumbnail": "printshit-img/body2_simple.jpg",
+      "content": [
+        {"type":"title","text":"Body2 - Simple"},
+        {"type":"paragraph","text":"Le body numéro 2 SIMPLE"},
+        {"type":"gallery","images":["printshit-img/body2_simple.jpg","printshit-img/body2_simple2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Version 2 du BODY, forme optimisé pour l'impression avec un grip permettant un meilleur grip lors de l'ouverture et devérouillage de la grenade."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY2 - CAMO",
+      "thumbnail": "printshit-img/body2_camo.jpg",
+      "content": [
+        {"type":"title","text":"Body2 - Camo"},
+        {"type":"paragraph","text":"Version 2 - Camo"},
+        {"type":"gallery","images":["printshit-img/body2_camo.jpg","printshit-img/body2_camo2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Version 2 du BODY, forme optimisé pour l'impression avec un grip permettant un meilleur grip lors de l'ouverture et devérouillage de la grenade.<br> Avec motif camo."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY3 - NADE",
+      "thumbnail": "printshit-img/body3_nade.jpg",
+      "content": [
+        {"type":"title","text":"Body3 - Nade"},
+        {"type":"paragraph","text":"Le body 3"},
+        {"type":"gallery","images":["printshit-img/body3_nade.jpg","printshit-img/body3_nade2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Version 3 du BODY, forme avec motifs plus réaliste d'une grenade a fragmentation.<br> Nécessite un peu plus de matière lors de l'impression."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY4 - SIMPLE",
+      "thumbnail": "printshit-img/body4_simple.jpg",
+      "content": [
+        {"type":"title","text":"Body4 - Simple"},
+        {"type":"paragraph","text":"Le body 4 de base"},
+        {"type":"gallery","images":["printshit-img/body4_simple.jpg","printshit-img/body4_simple2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Le body 4 est pensé pour pouvoir marquer et reconnaître sa grenade pendant les parties, en ajoutant par exemple une peinture fluorescente sur l'emplacement prévu, une bande de scotch de couleur ou d'autres repères."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY4 - TOILE",
+      "thumbnail": "printshit-img/body4_toile.jpg",
+      "content": [
+        {"type":"title","text":"Body1 - Toile"},
+        {"type":"paragraph","text":"Le body 4 avec motif TOILE"},
+        {"type":"gallery","images":["printshit-img/body4_toile.jpg","printshit-img/body4_toile2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Le body 4 est pensé pour pouvoir marquer et reconnaître sa grenade pendant les parties, en ajoutant par exemple une peinture fluorescente sur l'emplacement prévu, une bande de scotch de couleur ou d'autres repères.<br> Avec motif toile pour un meilleur GRIP."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY5 - RAINURE",
+      "thumbnail": "printshit-img/body5_rainure.jpg",
+      "content": [
+        {"type":"title","text":"Body5 - Rainure"},
+        {"type":"paragraph","text":"Le body 5 avec rainure"},
+        {"type":"gallery","images":["printshit-img/body5_rainure.jpg","printshit-img/body5_rainure2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Le body 5 a une forme de handgrip : la prise en main est bonne, le grip excellent et la forme originale."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "body",
+      "title": "BODY5 - FUZZYCAMO",
+      "thumbnail": "printshit-img/body5_fuzzycamo.jpg",
+      "content": [
+        {"type":"title","text":"Body5 - FuzzyCamo"},
+        {"type":"paragraph","text":"Le Body 5 a une tenue ergonomique dans la main, semblable à une poignée d'arme de poing."},
+        {"type":"gallery","images":["printshit-img/body5_fuzzycamo.jpg","printshit-img/body5_fuzzycamo2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Le body 5 a une forme de handgrip : la prise en main est bonne, le grip excellent et la forme originale.<br>Grip avant est en motif FUZZY et le grip latéral motifs CAMO."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression"},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "bague",
+      "title": "BAG",
+      "thumbnail": "printshit-img/bag.jpg",
+      "content": [
+        {"type":"title","text":"bag"},
+        {"type":"paragraph","text":"Bague dans le kit d'origine Sh1tN4de"},
+        {"type":"gallery","images":["printshit-img/bag.jpg","printshit-img/body1_simple2.jpg"]},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Impression avec support."},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "bague",
+      "title": "BAG_rainure",
+      "thumbnail": "printshit-img/rainure2.jpg",
+      "content": [
+        {"type":"title","text":"bag rainure"},
+        {"type":"paragraph","text":"Bague avec rainure plus proéminente"},
+        {"type":"gallery","images":["printshit-img/rainure2.jpg","printshit-img/rainure.jpg"]},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Impression avec support."},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "bague",
+      "title": "BAG_rainure45",
+      "thumbnail": "printshit-img/rainure452.jpg",
+      "content": [
+        {"type":"title","text":"bag rainure45"},
+        {"type":"paragraph","text":"Bague avec rainure angle 45°"},
+        {"type":"gallery","images":["printshit-img/rainure452.jpg","printshit-img/rainure45.jpg"]},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Impression avec support."},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "bague",
+      "title": "BAG_losange",
+      "thumbnail": "printshit-img/losange2.jpg",
+      "content": [
+        {"type":"title","text":"bag losange"},
+        {"type":"paragraph","text":"Bague avec rainure en losange."},
+        {"type":"gallery","images":["printshit-img/losange2.jpg","printshit-img/losange.jpg"]},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Impression avec support."},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "bague",
+      "title": "BAG_rainurebig",
+      "thumbnail": "printshit-img/rainurebig2.jpg",
+      "content": [
+        {"type":"title","text":"bag rainurebig"},
+        {"type":"paragraph","text":"Bague avec rainures plus grosses et espacées"},
+        {"type":"gallery","images":["printshit-img/rainurebig2.jpg","printshit-img/rainurebig.jpg"]},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Impression avec support."},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+    {
+      "id": "Assemblage",
+      "category": "bague",
+      "title": "BAG_rainuresmall",
+      "thumbnail": "printshit-img/rainuresmall2.jpg",
+      "content": [
+        {"type":"title","text":"bag petites rainures"},
+        {"type":"paragraph","text":"Bague avec petites rainures."},
+        {"type":"gallery","images":["printshit-img/rainuresmall2.jpg","printshit-img/rainuresmall.jpg"]},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Impression avec support."},
+        {"type":"link","text":"Voir sur Cults3D","url":"404.html"}
+      ]
+    },
+	{
+      "id": "Printshit1",
+      "category": "printshit",
+      "title": "Pressure switch",
+      "thumbnail": "printshit-img/switch.jpg",
+      "content": [
+        {"type":"title","text":"Produit Pr1ntSh1t 1"},
+        {"type":"paragraph","text":"Pressure Switch Airsoft DIY (Action 350lm)"},
+        {"type":"gallery","images":["printshit-img/switch.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Interrupteur déporté (pressure switch) conçu pour la lampe torche 350 lumens de chez Action. Une solution tactique ultra-économique qui revient à moins de 5 € au total (lampe et filament compris). Compact et avec guide d'assemblage."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression."},
+        {"type":"link","text":"Voir sur Cults3D","url":"https://cults3d.com/fr/mod%C3%A8le-3d/divers/pressure-switch-airsoft-diy-action-350lm"}
+      ]
+    },
+	{
+      "id": "Printshit1",
+      "category": "printshit",
+      "title": "CM.355 BODY",
+      "thumbnail": "printshit-img/cm355.jpg",
+      "content": [
+        {"type":"title","text":"Produit Pr1ntSh1t 1"},
+        {"type":"paragraph","text":"Kit de rails et supports pour shotgun airsoft CYMA CM.355"},
+        {"type":"gallery","images":["printshit-img/cm355.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Kit installé sur un CYMA CM.355 : rail avec support pour 3 ou 4 cartouches, et rail avant sous la pompe avec handstop et emplacement pour lampe ou laser. Vérifiez la compatibilité avec votre modèle avant l’achat.<br>Compatibilité du rail avec cartouches : M870 et autres modeles trishot CYMA."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression."},
+        {"type":"link","text":"Voir sur Cults3D","url":"https://cults3d.com/fr/mod%C3%A8le-3d/divers/kit-de-rails-et-supports-pour-shotgun-airsoft-cyma-cm-355"}
+      ]
+    },
+	{
+      "id": "Printshit1",
+      "category": "printshit",
+      "title": "HANDSTOP",
+      "thumbnail": "printshit-img/ancre.jpg",
+      "content": [
+        {"type":"title","text":"Produit Pr1ntSh1t 1"},
+        {"type":"paragraph","text":"Poignée avant / Handstop ANCRE Fixation M-LOK (Airsoft / M4 / AR-15 / AK)."},
+        {"type":"gallery","images":["printshit-img/ancre.jpg","printshit-img/ancre1.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"Le modèle ANCRE - PRINTSH1T est un handstop / poignée avant inspiré du design Anchor de railscales. <br>Montage réversible (90° ou 70°) ."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression."},
+        {"type":"link","text":"Voir sur Cults3D","url":"https://cults3d.com/fr/mod%C3%A8le-3d/divers/poignee-avant-handstop-ancre-fixation-m-lok-airsoft-m4-ar-15-ak-pr"}
+      ]
+    },
+    {
+      "id": "Printshit2",
+      "category": "printshit",
+      "title": "AMMOBOX 9mm",
+      "thumbnail": "printshit-img/9mm.jpg",
+      "content": [
+        {"type":"title","text":"Produit Pr1ntSh1t 2"},
+        {"type":"paragraph","text":"9mm Boîte de transport – 50 cartouches."},
+        {"type":"gallery","images":["printshit-img/9mm.jpg","printshit-img/9mm2.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":"système de couvercle à glissière assure une fermeture simple, fiable et rapide, idéale pour les déplacements vers le stand de tir. Son design a été pensé pour offrir une excellente ergonomie : les logements permettent de saisir facilement chaque cartouche, d'ouvrir la boite même avec des gants."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression."},
+        {"type":"link","text":"Voir sur Cults3D","url":"https://cults3d.com/fr/mod%C3%A8le-3d/divers/9mm-boite-de-transport-50-cartouches-boite-a-glissiere-ergonomique-design"}
+      ]
+    },
+    {
+      "id": "Printshit3",
+      "category": "printshit",
+      "title": "AMMOBOX 762x51",
+      "thumbnail": "printshit-img/762-25.jpg",
+      "content": [
+        {"type":"title","text":"Produit Pr1ntSh1t 3"},
+        {"type":"paragraph","text":"7.62 x 51 - Boite de Munition camo - x25."},
+        {"type":"gallery","images":["printshit-img/762-25.jpg","printshit-img/762.jpg"]},
+        {"type":"title","text":"Description du modèle"},
+        {"type":"paragraph","text":" couvercle à glissière assure une fermeture simple, fiable et rapide, idéale pour les déplacements vers le stand de tir. Son design a été pensé pour offrir une excellente ergonomie : les logements permettent de saisir facilement chaque cartouche, d'ouvrir la boite même avec des gants. <br>Motif effet camo, cette boîte se démarque par son style moderne tout en restant compacte et pratique."},
+        {"type":"title","text":"Conseil d'impression"},
+        {"type":"paragraph","text":"Ne nécessite pas d'aide d'impression."},
+        {"type":"link","text":"Voir sur Cults3D","url":"https://cults3d.com/fr/mod%C3%A8le-3d/divers/7-62-x-51-boite-de-munition-camo-25-cartouches-pr1ntsh1t"}
+      ]
+    }
   ]
 }
